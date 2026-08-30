@@ -30,7 +30,28 @@ An enterprise-grade academic prototype designed for deep email header forensics,
 
 ## 🚀 Quick Start & Installation
 
-### Option A: Local Execution (Fastest)
+### Option A: 1-Click Executable Launcher (Fastest & Easiest)
+
+Simply double-click:
+```bash
+start_app.exe
+```
+*(Or run `start_app.exe` from PowerShell / Command Prompt)*
+
+This executable will automatically:
+1. Validate Python and Node.js prerequisites.
+2. Train/calibrate the ML threat models if not already generated.
+3. Start the FastAPI backend on `http://localhost:8000`.
+4. Start the React/Vite analyst dashboard on `http://localhost:5173`.
+5. Check service health and automatically launch your default browser.
+6. Provide an interactive management console with automatic, clean process tree termination when closed (no orphaned ports).
+
+> [!TIP]
+> To recompile the executable at any time, simply run `build_exe.bat`.
+
+---
+
+### Option B: Manual Local Execution
 
 #### 1. Backend Setup (Python 3.10+)
 ```bash
@@ -51,11 +72,12 @@ Access the Dashboard at: `http://localhost:5173`
 
 ---
 
-### Option B: Docker Compose Deployment
+### Option C: Docker Compose Deployment
 ```bash
 docker compose up --build
 ```
 Access the Dashboard at: `http://localhost`
+
 
 ---
 
